@@ -1,5 +1,5 @@
+***
 
----
 layout: people
 title: Albert Einstein
 permalink: /people

@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Department for Business, Innovation, Science and Trade 
+subtitle: <a href='#'>Affiliations</a>. Department for Business, Innovation, Science and Trade
 
 profile:
   align: right
