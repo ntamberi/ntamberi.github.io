@@ -13,23 +13,26 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
-
 ## Publications
+
 <div class="publications">
   {% bibliography --file papers --query @*[keywords~=published] %}
 </div>
 
 ## Working Papers
+
 <div class="publications">
   {% bibliography --file papers --query @*[keywords~=working_paper] %}
 </div>
 
 ## Briefing Papers
+
 <div class="publications">
   {% bibliography --file papers --query @*[keywords~=briefing_paper] %}
 </div>
 
 ## Blogs
+
 <div class="publications">
   {% bibliography --file papers --query @*[keywords~=blog] %}
 </div>
