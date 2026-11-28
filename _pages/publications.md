@@ -23,3 +23,13 @@ nav_order: 2
 <div class="publications">
   {% bibliography --file papers --query @*[keywords~=working_paper] %}
 </div>
+
+## Briefing Papers
+<div class="publications">
+  {% bibliography --file papers --query @*[keywords~=briefing_paper] %}
+</div>
+
+## Blogs
+<div class="publications">
+  {% bibliography --file papers --query @*[keywords~=blog] %}
+</div>
