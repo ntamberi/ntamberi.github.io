@@ -1,0 +1,303 @@
+# Edit this file to update your research list. Sections: published, working_paper, briefing_paper, blog
+published:
+- title: 'Export-platform foreign direct investment and trade policy uncertainty: Evidence from Brexit'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: Economica
+  year: '2024'
+  page: https://onlinelibrary.wiley.com/doi/10.1111/ecca.12495
+  link: https://onlinelibrary.wiley.com/doi/10.1111/ecca.12495
+- title: The effects of leaving the EU on the geography of UK trade
+  authors: Michael Gasiorek, <strong>Nicolò Tamberi</strong>
+  venue: Economic Policy
+  year: '2023'
+  pdf: ./assets/files/tca_final.pdf
+  page: https://academic.oup.com/economicpolicy/article/38/116/707/7146499
+  link: ./assets/files/tca_final.pdf
+- title: Value chains and domestic competitiveness
+  authors: Michael Gasiorek, Alasdair Smith, <strong>Nicolò Tamberi</strong>
+  venue: National Institute Economic Review
+  year: '2020'
+  page: https://doi.org/10.1017/nie.2020.17
+  link: https://doi.org/10.1017/nie.2020.17
+working_paper:
+- title: 'The trade elasticity from tariffbased regressions: What do we measure?'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP Working Paper
+  year: '2026'
+  pdf: https://citp.ac.uk/publications/the-trade-elasticity-from-tariff-based-regressions-what-do-we-measure
+  link: https://citp.ac.uk/publications/the-trade-elasticity-from-tariff-based-regressions-what-do-we-measure
+- title: The elasticity of imports to MFN tariffs
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP Working Paper
+  year: '2026'
+  pdf: https://citp.ac.uk/publications/the-elasticity-of-imports-to-mfn-tariffs
+  link: https://citp.ac.uk/publications/the-elasticity-of-imports-to-mfn-tariffs
+- title: 'The dynamics of the trade elasticity: Evidence from the 2018 US trade war'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP Working Paper
+  year: '2025'
+  pdf: ./assets/files/dynamic_trade_elasticity.pdf
+  page: https://citp.ac.uk/publications/the-dynamics-of-the-trade-elasticity-evidence-from-the-2018-us-trade-war
+  link: ./assets/files/dynamic_trade_elasticity.pdf
+- title: 'Preferential trade agreements under policy uncertainty: theory and evidence from Brexit'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP Working Paper
+  year: '2025'
+  pdf: ./assets/files/pta_uncertainty.pdf
+  page: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5734048
+  link: ./assets/files/pta_uncertainty.pdf
+- title: 'How to price CBAM permits: Combining the markets for ETS and CBAM carbon permits'
+  authors: <strong>Nicolò Tamberi</strong>, L Alan Winters
+  venue: CITP Working Paper
+  year: '2025'
+  pdf: https://citp.ac.uk/publications/how-to-price-cbam-permits-combining-the-markets-for-ets-and-cbam-carbon-permits-revised
+  link: https://citp.ac.uk/publications/how-to-price-cbam-permits-combining-the-markets-for-ets-and-cbam-carbon-permits-revised
+- title: 'The welfare effects of leaving the EU: a first ex-post assessment'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP Working Paper
+  year: '2024'
+  pdf: https://citp.ac.uk/publications/the-welfare-effects-of-leaving-the-eu-a-first-ex-post-assessment
+  link: https://citp.ac.uk/publications/the-welfare-effects-of-leaving-the-eu-a-first-ex-post-assessment
+- title: Trade data statistics
+  authors: Michael Gasiorek, <strong>Nicolò Tamberi</strong>
+  venue: Department of Economics, University of Sussex Business School Working Paper Series
+  year: '2021'
+  pdf: https://www.sussex.ac.uk/webteam/gateway/file.php?name=wps-09-2021.pdf&site=24
+  link: https://www.sussex.ac.uk/webteam/gateway/file.php?name=wps-09-2021.pdf&site=24
+briefing_paper:
+- title: 'Towards the EU–UK Reset: What can we learn from the impact of Brexit on Japanese Multinational Enterprises in Europe?'
+  authors: Minako Morita-Jaeger, <strong>Nicolò Tamberi</strong>
+  venue: CITP Briefing Paper
+  year: '2026'
+  page: https://citp.ac.uk/publications/https-citp-ac-uk-publications-towards-the-eu-uk-reset-japanese-multinational-enterprises-in-europe
+  link: https://citp.ac.uk/publications/https-citp-ac-uk-publications-towards-the-eu-uk-reset-japanese-multinational-enterprises-in-europe
+- title: 'Certainty pays off: The tangible trade benefits of the UK-India trade agreement (that no one talks about)'
+  authors: <strong>Nicolò Tamberi</strong>, Ingo Borchert, Mattia Di Ubaldo
+  venue: CITP Briefing Paper
+  year: '2026'
+  page: https://citp.ac.uk/publications/certainty-pays-off-the-tangible-trade-benefits-of-the-uk-india-trade-agreement-that-no-one-talks-about
+  link: https://citp.ac.uk/publications/certainty-pays-off-the-tangible-trade-benefits-of-the-uk-india-trade-agreement-that-no-one-talks-about
+- title: 'Regulatory cooperation through trade: Trends, challenges and recommendations for middle-power countries'
+  authors: Jiyeong Go, Emily Lydgate, Andrew Lang, Minako Morita-Jaeger, Joris Hoste, <strong>Nicolò Tamberi</strong>, Bernard Hoekman
+  venue: CITP Briefing Paper
+  year: '2025'
+  page: https://citp.ac.uk/publications/regulatory-cooperation-through-trade-trends-challenges-and-recommendations-for-middle-power-countries
+  link: https://citp.ac.uk/publications/regulatory-cooperation-through-trade-trends-challenges-and-recommendations-for-middle-power-countries
+- title: Trade and Growth
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: UKTPO Briefing Paper
+  year: '2023'
+  page: https://www.uktpo.org/briefing-papers/trade-and-growth/
+  link: https://www.uktpo.org/briefing-papers/trade-and-growth/
+- title: 'Joining the CPTPP: Economic Opportunities and Political Dilemmas of Future Expansions for the UK'
+  authors: Guillermo Larbalestier, Minako Morita-Jaeger, <strong>Nicolò Tamberi</strong>, Manuel Tong Koecklin
+  venue: UKTPO Briefing Paper
+  year: '2023'
+  page: https://www.uktpo.org/briefing-papers/joining-the-cptpp-economic-opportunities-and-political-dilemmas-of-future-expansions-for-the-uk/
+  link: https://www.uktpo.org/briefing-papers/joining-the-cptpp-economic-opportunities-and-political-dilemmas-of-future-expansions-for-the-uk/
+- title: 'Preference utilisation in the TCA: how are we doing?'
+  authors: <strong>Nicolò Tamberi</strong>, Manuel Tong Koecklin
+  venue: UKTPO Briefing Paper
+  year: '2022'
+  page: https://www.uktpo.org/briefing-papers/preference-utilisation-in-the-tca-how-are-we-doing/
+  link: https://www.uktpo.org/briefing-papers/preference-utilisation-in-the-tca-how-are-we-doing/
+- title: 'Links between services and manufacturing trade in the UK: Mode 5 and beyond'
+  authors: Ingo Borchert, Michael Gasiorek, Guillermo Larbalestier, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO Briefing Paper
+  year: '2022'
+  page: https://www.uktpo.org/briefing-papers/links-between-services-and-manufacturing-trade-in-the-uk-mode-5-and-beyond/
+  link: https://www.uktpo.org/briefing-papers/links-between-services-and-manufacturing-trade-in-the-uk-mode-5-and-beyond/
+- title: 'Post-Brexit: Trade in goods and services (II)'
+  authors: Yohannes Ayele, Guillermo Larbalestier, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO Briefing Paper
+  year: '2021'
+  page: https://www.uktpo.org/briefing-papers/post-brexit-ii-trade-in-goods-and-services/
+  link: https://www.uktpo.org/briefing-papers/post-brexit-ii-trade-in-goods-and-services/
+- title: 'Post-Brexit: UK Trade in Goods'
+  authors: Yohannes Ayele, Guillermo Larbalestier, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO Briefing Paper
+  year: '2021'
+  page: https://www.uktpo.org/briefing-papers/post-brexit-uk-trade-in-goods/
+  link: https://www.uktpo.org/briefing-papers/post-brexit-uk-trade-in-goods/
+- title: 'The “bearable lightness” of Brexit on the ACP countries’ trade: global value chains and rules of origin'
+  authors: Pierluigi Montalbano, Silvia Nenci, <strong>Nicolò Tamberi</strong>, L. Alan Winters
+  venue: UKTPO Briefing Paper
+  year: '2020'
+  page: https://www.uktpo.org/briefing-papers/the-bearable-lightness-of-brexit-on-the-acp-countries-trade-global-value-chains-and-rules-of-origin/
+  link: https://www.uktpo.org/briefing-papers/the-bearable-lightness-of-brexit-on-the-acp-countries-trade-global-value-chains-and-rules-of-origin/
+- title: Recommendations on the UK Government’s Global Tariff proposals
+  authors: Michael Gasiorek, Julia Magntorn Garrett, <strong>Nicolò Tamberi</strong>, L. Alan Winters
+  venue: UKTPO Briefing Paper
+  year: '2020'
+  page: https://www.uktpo.org/briefing-papers/recommendations-on-the-uk-governments-global-tariff-proposals/
+  link: https://www.uktpo.org/briefing-papers/recommendations-on-the-uk-governments-global-tariff-proposals/
+- title: 'Not backing Britain: FDI inflows since the Brexit referendum'
+  authors: Ilona Serwicka, <strong>Nicolò Tamberi</strong>
+  venue: UK Trade Policy Observatory Briefing Paper
+  year: '2018'
+  pdf: https://blogs.sussex.ac.uk/uktpo/files/2018/10/BP23interactive.pdf
+  page: https://www.uktpo.org/briefing-papers/not-backing-britain-fdi-inflows-since-the-brexit-referendum/
+  link: https://blogs.sussex.ac.uk/uktpo/files/2018/10/BP23interactive.pdf
+- title: The Engagement of UK Regions in Mode 5 Services Exports
+  authors: Ingo Borchert, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO Briefing Paper
+  year: '2018'
+  page: https://www.uktpo.org/briefing-papers/the-engagement-of-uk-regions-in-mode-5-services-exports/
+  link: https://www.uktpo.org/briefing-papers/the-engagement-of-uk-regions-in-mode-5-services-exports/
+- title: 'Brexit and Regional Services Exports: A Heat Map Approach'
+  authors: Ingo Borchert, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO Briefing Paper
+  year: '2018'
+  page: https://www.uktpo.org/briefing-papers/brexit-and-regional-services-exports-a-heat-map-approach/
+  link: https://www.uktpo.org/briefing-papers/brexit-and-regional-services-exports-a-heat-map-approach/
+blog:
+- title: 'One year on: has Trump killed world trade? Not yet!'
+  authors: <strong>Nicolò Tamberi</strong>, L. Alan Winters
+  venue: CITP
+  year: '2026'
+  page: https://citp.ac.uk/publications/one-year-on-has-trump-killed-world-trade-not-yet
+  link: https://citp.ac.uk/publications/one-year-on-has-trump-killed-world-trade-not-yet
+- title: 'A beginner’s guide to tariffs: Why are they harmful?'
+  authors: Mattia Di Ubaldo, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2025'
+  page: https://www.uktpo.org/2025/04/25/a-beginners-guide-to-tariffs-why-are-they-harmful/
+  link: https://www.uktpo.org/2025/04/25/a-beginners-guide-to-tariffs-why-are-they-harmful/
+- title: 'Reciprocal tariffs: some simulations'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP
+  year: '2025'
+  page: https://citp.ac.uk/publications/reciprocal-tariffs-some-simulations
+  link: https://citp.ac.uk/publications/reciprocal-tariffs-some-simulations
+- title: The bazooka diplomacy of Trump’s tariffs
+  authors: Michael Gasiorek, <strong>Nicolò Tamberi</strong>
+  venue: VoxEU
+  year: '2025'
+  page: https://cepr.org/voxeu/columns/bazooka-diplomacy-trumps-tariffs
+  link: https://cepr.org/voxeu/columns/bazooka-diplomacy-trumps-tariffs
+- title: Will Trump impose his tariffs? They could reduce the UK’s exports by £22 billion
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP
+  year: '2024'
+  page: https://citp.ac.uk/publications/trumps-tariffs-could-reduce-uk-exports-by-22-billion
+  link: https://citp.ac.uk/publications/trumps-tariffs-could-reduce-uk-exports-by-22-billion
+- title: Trump’s tariff proposal could cost over $2,000 (£1,500) per capita to US consumers
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP
+  year: '2024'
+  page: https://citp.ac.uk/publications/trumps-tariff-proposal-could-cost-over-2000-1500-per-capita-to-us-consumers
+  link: https://citp.ac.uk/publications/trumps-tariff-proposal-could-cost-over-2000-1500-per-capita-to-us-consumers
+- title: Should the UK join the Pan-Euro-Mediterranean convention?
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP
+  year: '2024'
+  page: https://citp.ac.uk/publications/should-the-uk-join-pem
+  link: https://citp.ac.uk/publications/should-the-uk-join-pem
+- title: Some goods (and some less good) news from UK trade
+  authors: Michael Gasiorek, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2024'
+  page: https://www.uktpo.org/2024/02/15/some-goods-and-some-less-good-news-from-uk-trade/
+  link: https://www.uktpo.org/2024/02/15/some-goods-and-some-less-good-news-from-uk-trade/
+- title: 'Understanding data: making the right comparison is hard to do'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: CITP
+  year: '2023'
+  page: https://citp.ac.uk/publications/understanding-data-making-the-right-comparison-is-hard-to-do
+  link: https://citp.ac.uk/publications/understanding-data-making-the-right-comparison-is-hard-to-do
+- title: Rules of origin do matter after all!
+  authors: Michael Gasiorek, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2023'
+  page: https://www.uktpo.org/2023/05/19/rules-of-origin-do-matter-after-all/
+  link: https://www.uktpo.org/2023/05/19/rules-of-origin-do-matter-after-all/
+- title: 'Two years since the TCA came into force: What has happened to UK-EU trade?'
+  authors: Guillermo Larbalestier, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2023'
+  page: https://www.uktpo.org/2023/02/10/two-years-since-the-tca-came-into-force-what-has-happened-to-uk-eu-trade/
+  link: https://www.uktpo.org/2023/02/10/two-years-since-the-tca-came-into-force-what-has-happened-to-uk-eu-trade/
+- title: 'The UK-EU Trade and Cooperation Agreement (TCA) one year on: trade in goods'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2022'
+  page: https://www.uktpo.org/2022/02/11/tca-one-year-on-trade-in-goods/
+  link: https://www.uktpo.org/2022/02/11/tca-one-year-on-trade-in-goods/
+- title: 'UK-EU trade and the TCA update: results up to April 2021'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2021'
+  page: https://www.uktpo.org/2021/07/23/uk-eu-trade-results-april-2021/
+  link: https://www.uktpo.org/2021/07/23/uk-eu-trade-results-april-2021/
+- title: 'What can we learn from one month’s trade data: UK-EU trade in January 2021'
+  authors: Yohannes Ayele, <strong>Nicolò Tamberi</strong>, Guillermo Larbalestier
+  venue: UKTPO
+  year: '2021'
+  page: https://www.uktpo.org/2021/03/15/uk-eu-trade-january-2021/
+  link: https://www.uktpo.org/2021/03/15/uk-eu-trade-january-2021/
+- title: The value of the CPTPP for the UK
+  authors: Michael Gasiorek, <strong>Nicolò Tamberi</strong>, Guillermo Larbalestier
+  venue: UKTPO
+  year: '2021'
+  page: https://www.uktpo.org/2021/02/03/the-value-of-the-cptpp-for-the-uk/
+  link: https://www.uktpo.org/2021/02/03/the-value-of-the-cptpp-for-the-uk/
+- title: A quick recap on the costs of No Deal
+  authors: Michael Gasiorek, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2020'
+  page: https://www.uktpo.org/2020/12/15/a-quick-recap-on-the-costs-of-no-deal/
+  link: https://www.uktpo.org/2020/12/15/a-quick-recap-on-the-costs-of-no-deal/
+- title: Export-platform FDI and Brexit Uncertainty
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2020'
+  page: https://www.uktpo.org/2020/02/14/export-platform-fdi-and-brexit-uncertainty/
+  link: https://www.uktpo.org/2020/02/14/export-platform-fdi-and-brexit-uncertainty/
+- title: How much is a Free Trade Agreement with the US worth to the UK economy?
+  authors: Michael Gasiorek, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2019'
+  page: https://www.uktpo.org/2019/12/12/how-much-is-a-free-trade-agreement-with-the-us-worth-to-the-uk-economy/
+  link: https://www.uktpo.org/2019/12/12/how-much-is-a-free-trade-agreement-with-the-us-worth-to-the-uk-economy/
+- title: 'The Writing on the Wall: FDI Inflows and Brexit'
+  authors: <strong>Nicolò Tamberi</strong>, Ingo Borchert
+  venue: UKTPO
+  year: '2019'
+  page: https://www.uktpo.org/2019/06/28/the-writing-on-the-wall-fdi-inflows-and-brexit/
+  link: https://www.uktpo.org/2019/06/28/the-writing-on-the-wall-fdi-inflows-and-brexit/
+- title: 'The UK’s Continuity Trade Agreements: Is the roll-over complete?'
+  authors: <strong>Nicolò Tamberi</strong>, L. Alan Winters
+  venue: UKTPO
+  year: '2019'
+  page: https://www.uktpo.org/2019/03/29/the-uks-continuity-trade-agreements-is-the-roll-over-complete/
+  link: https://www.uktpo.org/2019/03/29/the-uks-continuity-trade-agreements-is-the-roll-over-complete/
+- title: 'FDI in UK and Brexit: are there regional patterns?'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2019'
+  page: https://www.uktpo.org/2019/02/19/fdi-in-uk-and-brexit-are-there-regional-patterns/
+  link: https://www.uktpo.org/2019/02/19/fdi-in-uk-and-brexit-are-there-regional-patterns/
+- title: Would Canada-plus do the trick?
+  authors: L. Alan Winters, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2018'
+  page: https://www.uktpo.org/2018/09/26/would-canada-plus-do-the-trick/
+  link: https://www.uktpo.org/2018/09/26/would-canada-plus-do-the-trick/
+- title: 'Trading on ‘WTO Rules’ is NOT the best option: the treachery of growth rates'
+  authors: <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2018'
+  page: https://www.uktpo.org/2018/08/07/trading-on-wto-rules-is-not-the-best-option-the-treachery-of-growth-rates/
+  link: https://www.uktpo.org/2018/08/07/trading-on-wto-rules-is-not-the-best-option-the-treachery-of-growth-rates/
+- title: Leave-voting regions are “most exposed” to Brexit services shock
+  authors: Ingo Borchert, <strong>Nicolò Tamberi</strong>
+  venue: UKTPO
+  year: '2018'
+  page: https://www.uktpo.org/2018/01/11/regional-services-exports/
+  link: https://www.uktpo.org/2018/01/11/regional-services-exports/
+- title: The impact of Brexit on cross-channel trade and the practical challenges facing the UK economy post-Brexit
+  authors: <strong>Nicolò Tamberi</strong>, Charlotte Humma
+  venue: UKTPO
+  year: '2017'
+  page: https://www.uktpo.org/2017/10/26/the-impact-of-brexit-on-cross-channel-trade-and-the-practical-challenges-facing-the-uk-economy-post-brexit/
+  link: https://www.uktpo.org/2017/10/26/the-impact-of-brexit-on-cross-channel-trade-and-the-practical-challenges-facing-the-uk-economy-post-brexit/

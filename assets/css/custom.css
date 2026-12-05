@@ -1,0 +1,5 @@
+/* Small additions to the Minimal Light theme */
+.publications .col-sm-12 { width: 100%; }
+.publications .pub-row { display: block; }
+ul.compact-list { padding-left: 1.2em; }
+ul.compact-list li { margin-bottom: 0.6em; line-height: 1.45; }
